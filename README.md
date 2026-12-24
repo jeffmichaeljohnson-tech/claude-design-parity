@@ -54,7 +54,7 @@ For a stack-specific specialization (recommended for Tauri projects), copy `exam
 
 ## How it works
 
-A parity run executes five phases:
+A parity run executes six phases:
 
 1. **Project discovery.** Reads your `CLAUDE.md` and `package.json` to learn state idioms, native bridge module, motion gating helper, styling idiom, layout conventions, and launch commands. Restates them back to you for confirmation.
 2. **Ingest.** Finds the latest design output (scans `~/Desktop`, falls back to `~/Downloads` and any project-specific archive), moves it into `docs/design/handoffs/YYYY-MM-DD/`, and updates `CHANGELOG.md` plus `CURRENT.md`.
@@ -123,7 +123,7 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md). The most valuable contributions are ne
 
 This project lives alongside the author's other Claude Code OSS work:
 
-- [`claude-code-toolkit`](https://github.com/jeffmichaeljohnson-tech/claude-code-toolkit). Production-grade infrastructure toolkit for Claude Code.
+- `claude-code-toolkit` (private repository). Production-grade infrastructure toolkit for Claude Code.
 - [`neurotoken`](https://github.com/jeffmichaeljohnson-tech/neurotoken). Adaptive thinking allocation for Claude Code.
 
 ## License
