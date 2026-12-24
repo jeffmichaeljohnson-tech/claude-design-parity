@@ -11,7 +11,7 @@ For each `(viewport, route)` pair, the script captures:
 1. **Design screenshot.** Full-page PNG of the design source URL at that viewport. Saved as `design-<width>w-<route>.png`.
 2. **Impl screenshot.** Full-page PNG of the impl URL at that viewport. Saved as `impl-<width>w-<route>.png`.
 3. **Diff overlay.** Pixelmatch comparison with mismatched pixels rendered in red over a faded version of one source. Saved as `diff-<width>w-<route>.png`.
-4. **Aria snapshot.** Playwright's accessibility tree for the impl page, captured as YAML. Saved as `<route>.aria.yaml`.
+4. **Aria snapshot.** Playwright's accessibility tree for the impl page, captured as YAML. Saved as `<width>w-<route>.aria.yaml`.
 
 File names are deterministic (no timestamps). Re-running the script with the same `--out` directory cleans first, but only if it finds a `manifest.json` sentinel marking the directory as a previous run output. This prevents accidental wipes.
 
@@ -120,7 +120,7 @@ When a route is flagged, follow this sequence:
 
 ## Aria snapshots
 
-The `<route>.aria.yaml` files capture Playwright's accessibility tree. v0.1 doesn't auto-diff them, but they're useful in two scenarios:
+The `<width>w-<route>.aria.yaml` files capture Playwright's accessibility tree. v0.1 doesn't auto-diff them, but they're useful in two scenarios:
 
 - A visual regression has an obvious accessibility-tree explanation. Opening the aria snapshot tells you immediately whether a heading level shifted, an `aria-label` was lost, or a focus order changed.
 - You want to verify that a port preserves accessibility even when no visible regression appears. Eyeball the aria YAML for the new and old impl revisions; structural differences (missing landmarks, extra interactive elements) often surface here before they surface visually.

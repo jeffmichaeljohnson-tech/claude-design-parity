@@ -33,7 +33,7 @@ The script writes these files to `--out`:
 - `design-<width>w-<route>.png`. Design screenshot.
 - `impl-<width>w-<route>.png`. Impl screenshot.
 - `diff-<width>w-<route>.png`. Pixelmatch diff with red overlay on mismatched pixels.
-- `<route>.aria.yaml`. Playwright aria snapshot from the impl page (YAML, accessibility tree).
+- `<width>w-<route>.aria.yaml`. Playwright aria snapshot from the impl page (YAML, accessibility tree).
 - `report.json`. Machine-readable summary with sorted keys.
 - `report.md`. Human-readable summary table.
 - `manifest.json`. Sentinel file marking this directory as a previous run output (controls re-run cleanup).

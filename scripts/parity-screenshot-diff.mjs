@@ -232,7 +232,7 @@ function renderReportMd(report) {
   lines.push('- `design-<width>w-<route>.png`');
   lines.push('- `impl-<width>w-<route>.png`');
   lines.push('- `diff-<width>w-<route>.png` (red overlay on mismatched pixels)');
-  lines.push('- `<route>.aria.yaml` (Playwright aria snapshot from impl)');
+  lines.push('- `<width>w-<route>.aria.yaml` (Playwright aria snapshot from impl)');
   return lines.join('\n') + '\n';
 }
 
@@ -278,7 +278,7 @@ async function run() {
         const designPath = join(args.out, `design-${viewport}w-${slug}.png`);
         const implPath = join(args.out, `impl-${viewport}w-${slug}.png`);
         const diffPath = join(args.out, `diff-${viewport}w-${slug}.png`);
-        const ariaPath = join(args.out, `${slug}.aria.yaml`);
+        const ariaPath = join(args.out, `${viewport}w-${slug}.aria.yaml`);
 
         await writeFile(designPath, designCapture.screenshot);
         await writeFile(implPath, implCapture.screenshot);

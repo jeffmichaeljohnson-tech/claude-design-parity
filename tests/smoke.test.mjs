@@ -69,7 +69,7 @@ test('identical pages report zero regressions and exit 0', () => {
   assert.ok(existsSync(`${OUT}/design-375w-root.png`));
   assert.ok(existsSync(`${OUT}/impl-375w-root.png`));
   assert.ok(existsSync(`${OUT}/diff-375w-root.png`));
-  assert.ok(existsSync(`${OUT}/root.aria.yaml`));
+  assert.ok(existsSync(`${OUT}/375w-root.aria.yaml`));
   const report = JSON.parse(readFileSync(`${OUT}/report.json`, 'utf-8'));
   assert.equal(report.summary.regressions, 0);
   assert.equal(report.results.length, 1);
